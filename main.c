@@ -4,7 +4,7 @@
 int g_x = 0;
 int g_ans = 0;
 int i = 0;
-
+int ans = 0;
 int gcd(int,int);
 int main(void)
 {
@@ -22,9 +22,8 @@ int main(void)
     printf("%d", g_ans);
     return 0;
 }
-   int gcd(int g_x,int i)
+   int gcd(int g_x,int ans)
 { 
-   int ans = 0;
      for(i=1;i<=g_x;i++)
     { if  (9966990%i==0)
             ans = i;
