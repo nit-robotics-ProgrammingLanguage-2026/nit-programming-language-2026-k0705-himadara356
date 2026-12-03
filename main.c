@@ -5,20 +5,7 @@ int g_m = 9966990;
 int g_x = 0;
 int g_ans = 0;
 
-void calc_gcd(void)
-{
-    int r;
-    int a = g_m;
-    int b = g_x;
-    for (; b != 0;)
-    {
-        r = a % b;
-        a = b;
-        b = r;
-    }
-    g_ans = abs(a);
-}
-
+int saikou(int);
 int main(void)
 {
     scanf("%d", &g_x);
@@ -27,7 +14,21 @@ int main(void)
         printf("NG");
         return 0;
     }
-    calc_gcd();
+    if (g_x<0)
+    {
+      g_x = -1*g_x;  
+    }
+    g_ans = saikou(g_x);
     printf("%d", g_ans);
     return 0;
+}
+   int saikou(int g_x)
+{ 
+   int ans = 0;
+    int i = 0;
+     for(i=0;i<=g_x;i++)
+    { if  (9966990%i==0)
+            ans = i;
+    }
+    return ans;
 }
