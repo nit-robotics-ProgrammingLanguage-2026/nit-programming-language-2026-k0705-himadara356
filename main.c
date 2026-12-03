@@ -1,15 +1,14 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-int g_x = 0;
-int g_ans = 0;
-int i = 0;
-int ans = 0;
+
 int gcd(int,int);
 int main(void)
 {
+    int g_x = 0;
+    int g_ans = 0;
     scanf("%d", &g_x);
-    if (g_x > 9966990||g_x==0)
+    if (g_x > 9966990)
     {
         printf("NG");
         return 0;
@@ -22,10 +21,12 @@ int main(void)
     printf("%d", g_ans);
     return 0;
 }
-   int gcd(int g_x,int ans)
+   int gcd(int g_x,int g_ans)
 { 
+    int i = 0;
+    int ans = 0;
      for(i=1;i<=g_x;i++)
-    { if  (9966990%i==0)
+    { if  (9966990%i==0&&g_x)
             ans = i;
     }
     return ans;
