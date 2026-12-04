@@ -23,14 +23,14 @@ int main(void)
 }
    int gcd(int g_x,int g_ans)
 { 
-    int i = 0;
-    int ans = 0;
-    
-     for(i=1;i<=g_x;i++)
-    { if  (9966990%i==0&&g_x%i==0)
-      {
-        ans = i;
-      }
-    }
+    int ans;
+    int a = 9966990;
+    int b = g_x;
+
+    for (; b != 0;)
+    {
+        r = a % b;
+        a = b;
+        b = r;
     return ans;
 }
