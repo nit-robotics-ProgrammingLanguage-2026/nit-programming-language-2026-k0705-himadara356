@@ -5,32 +5,34 @@
 int gcd(int,int);
 int main(void)
 {
-    int g_x = 0;
-    int g_ans = 0;
-    scanf("%d", &g_x);
-    if (g_x > 9966990)
+    int x = 0;
+    int m = 0;
+    scanf("%d", &x);
+    if (x > 9966990)
     {
         printf("NG");
         return 0;
     }
-    if (g_x<0)
+    if (x<0)
     {
-      g_x = -1*g_x;  
+      x = -1*x;  
     }
-    g_ans = gcd(9966990,g_x);
-    printf("%d", g_ans);
+    m = gcd(9966990,x);
+    printf("%d", m);
     return 0;
 }
-   int gcd(int g_x,int g_ans)
+   int gcd(int x,int m)
 { 
-    int ans;
-    int a = 9966990;
-    int b = g_x;
+   int r;
+    int a = m;
+    int b = x;
 
     for (; b != 0;)
     {
         r = a % b;
         a = b;
         b = r;
-    return ans;
+    }
+
+    return abs(a);
 }
