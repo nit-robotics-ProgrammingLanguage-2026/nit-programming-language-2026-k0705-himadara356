@@ -25,13 +25,12 @@ int main(void)
 { 
     int i = 0;
     int ans = 0;
-    if (g_x==0)
-    {
-        ans = 9966990:
-            }
+    
      for(i=0;i<=g_x;i++)
     { if  (9966990%i==0&&g_x%i==0)
-            ans = i;
+      {
+        ans = i;
+      }
     }
     return ans;
 }
