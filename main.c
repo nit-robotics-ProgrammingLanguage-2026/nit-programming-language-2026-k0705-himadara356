@@ -17,7 +17,7 @@ int main(void)
     {
       g_x = -1*g_x;  
     }
-    g_ans = gcd(g_x,9966990);
+    g_ans = gcd(9966990,g_x);
     printf("%d", g_ans);
     return 0;
 }
